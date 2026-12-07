@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  font-family: 'Inter', san-serif;
+  box-sizing: border-box;
+}
+body {
+  padding: 25px;
+  background: linear-gradient(330deg,#4A463B,black,black,black,rgba(209, 174, 76, 0.525));
+  background-repeat: no-repeat;
+  margin: 0;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+.title {
+  color: #6579ff;
+  text-align: center;
+}
+p {
+  text-align: center;
+  padding: 15px 25px;
+  margin: 20px auto;
+}
+.new {
+  text-align: center;
+}
+.video {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+video {
+  width: auto;
+  height: 27pc;
+  border: 2px solid #ffffff;
+  border-radius: 20px;
+}
+h2 {
+  text-align: center;
+}
+header {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border: 2px solid white;
+  margin: 0;
+  padding: 20px 40px;
+  width: 100%;
+  position: sticky;
+  z-index: 100%;
+  bottom: 0;
+  top: 0;
+  background: rgba(255, 255, 255, 0.252) transparent;
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+img {
+  height: 50px;
+  width: auto;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.des {
+  font-size: 10px;
+}
